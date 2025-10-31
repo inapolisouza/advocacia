@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Áreas de Atuação - Advocacia Silva & Associados</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        .area-detail {
+            padding: 60px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .area-detail:last-child {
+            border-bottom: none;
+        }
+        .area-detail-content {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+        }
+        .area-detail-text {
+            flex: 1;
+        }
+        .area-detail-image {
+            flex: 1;
+        }
+        .area-detail-image img {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        .area-detail h3 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+        }
+        .area-services {
+            margin-top: 30px;
+        }
+        .area-services h4 {
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+        .area-services ul {
+            list-style: none;
+        }
+        .area-services ul li {
+            margin-bottom: 10px;
+            padding-left: 25px;
+            position: relative;
+        }
+        .area-services ul li:before {
+            content: '\f00c';
+            font-family: 'Font Awesome 5 Free';
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            color: var(--secondary-color);
+        }
+        
+        @media (max-width: 992px) {
+            .area-detail-content {
+                flex-direction: column;
+            }
+            .area-detail:nth-child(even) .area-detail-content {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Silva & Associados</h1>
+                <p>Advocacia e Consultoria Jurídica</p>
+            </div>
+            <nav>
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="menu">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="sobre.html">Sobre Nós</a></li>
+                    <li><a href="areas.html" class="active">Áreas de Atuação</a></li>
+                    <li><a href="equipe.html">Nossa Equipe</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Banner da Página -->
+    <section class="page-banner">
+        <div class="container">
+            <h1>Áreas de Atuação</h1>
+            <p>Conheça as áreas do Direito em que nosso escritório atua com excelência</p>
+        </div>
+    </section>
+
+    <!-- Introdução -->
+    <section class="intro">
+        <div class="container">
+            <p class="intro-text">A Silva & Associados oferece serviços jurídicos especializados em diversas áreas do Direito, com uma equipe de advogados altamente qualificados e experientes. Conheça abaixo nossas principais áreas de atuação e como podemos ajudar você ou sua empresa.</p>
+        </div>
+    </section>
+
+    <!-- Áreas de Atuação Detalhadas -->
+    <section class="areas-detalhadas">
+        <div class="container">
+            <!-- Direito Empresarial -->
+            <div id="empresarial" class="area-detail">
+                <div class="area-detail-content">
+                    <div class="area-detail-text">
+                        <h3>Direito Empresarial</h3>
+                        <p>Oferecemos assessoria jurídica completa para empresas de todos os portes, desde startups até grandes corporações, auxiliando em todas as etapas do ciclo empresarial.</p>
+                        <p>Nossa equipe especializada em Direito Empresarial possui ampla experiência em questões societárias, contratuais, recuperação de empresas e proteção patrimonial.</p>
+                        
+                        <div class="area-services">
+                            <h4>Serviços:</h4>
+                            <ul>
+                                <li>Constituição e reestruturação de empresas</li>
+                                <li>Elaboração e análise de contratos empresariais</li>
+                                <li>Fusões, aquisições e incorporações</li>
+                                <li>Recuperação judicial e extrajudicial</li>
+                                <li>Planejamento societário</li>
+                                <li>Proteção de propriedade intelectual</li>
+                                <li>Compliance empresarial</li>
+                                <li>Contencioso empresarial</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="area-detail-image">
+                        <img src="https://via.placeholder.com/500x300" alt="Direito Empresarial">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Direito Civil -->
+            <div id="civil" class="area-detail">
+                <div class="area-detail-content">
+                    <div class="area-detail-image">
+                        <img src="https://via.placeholder.com/500x300" alt="Direito Civil">
+                    </div>
+                    <div class="area-detail-text">
+                        <h3>Direito Civil</h3>
+                        <p>Atuamos em diversas questões relacionadas ao Direito Civil, oferecendo orientação jurídica e representação em processos judiciais e extrajudiciais para pessoas físicas e jurídicas.</p>
+                        <p>Nossa equipe possui expertise em responsabilidade civil, direito imobiliário, contratos e obrigações, garantindo a defesa eficiente dos interesses de nossos clientes.</p>
+                        
+                        <div class="area-services">
+                            <h4>Serviços:</h4>
+                            <ul>
+                                <li>Elaboração e análise de contratos civis</li>
+                                <li>Responsabilidade civil e indenizações</li>
+                                <li>Direito imobiliário (compra, venda, locação)</li>
+                                <li>Usucapião e regularização fundiária</li>
+                                <li>Direito do consumidor</li>
+                                <li>Cobranças e execuções</li>
+                                <li>Inventários e partilhas</li>
+                                <li>Mediação e arbitragem</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Direito Trabalhista -->
+            <div id="trabalhista" class="area-detail">
+                <div class="area-detail-content">
+                    <div class="area-detail-text">
+                        <h3>Direito Trabalhista</h3>
+                        <p>Oferecemos assessoria completa em questões trabalhistas, tanto para empregadores quanto para empregados, com foco na prevenção de litígios e na resolução eficiente de conflitos.</p>
+                        <p>Nossa equipe especializada em Direito do Trabalho atua na defesa dos interesses de nossos clientes, buscando sempre as melhores soluções dentro da legislação trabalhista.</p>
+                        
+                        <div class="area-services">
+                            <h4>Serviços:</h4>
+                            <ul>
+                                <li>Consultoria preventiva para empresas</li>
+                                <li>Elaboração de contratos de trabalho</li>
+                                <li>Defesa em reclamações trabalhistas</li>
+                                <li>Negociações coletivas</li>
+                                <li>Auditorias trabalhistas</li>
+                                <li>Terceirização e quarteirização</li>
+                                <li>Compliance trabalhista</li>
+                                <li>Representação perante órgãos fiscalizadores</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="area-detail-image">
+                        <img src="https://via.placeholder.com/500x300" alt="Direito Trabalhista">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Direito de Família -->
+            <div id="familia" class="area-detail">
+                <div class="area-detail-content">
+                    <div class="area-detail-image">
+                        <img src="https://via.placeholder.com/500x300" alt="Direito de Família">
+                    </div>
+                    <div class="area-detail-text">
+                        <h3>Direito de Família</h3>
+                        <p>Atuamos com sensibilidade e profissionalismo em questões familiares, oferecendo suporte jurídico em momentos delicados e importantes da vida de nossos clientes.</p>
+                        <p>Nossa equipe especializada em Direito de Família busca sempre soluções que preservem as relações familiares, priorizando acordos e mediações quando possível.</p>
+                        
+                        <div class="area-services">
+                            <h4>Serviços:</h4>
+                            <ul>
+                                <li>Divórcio consensual e litigioso</li>
+                                <li>Guarda de filhos e regulamentação de visitas</li>
+                                <li>Pensão alimentícia</li>
+                                <li>Investigação de paternidade</li>
+                                <li>Inventário e partilha de bens</li>
+                                <li>União estável e união homoafetiva</li>
+                                <li>Adoção</li>
+                                <li>Planejamento sucessório</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Direito Tributário -->
+            <div id="tributario" class="area-detail">
+                <div class="area-detail-content">
+                    <div class="area-detail-text">
+                        <h3>Direito Tributário</h3>
+                        <p>Oferecemos assessoria especializada em questões tributárias, auxiliando pessoas físicas e jurídicas a otimizar sua carga tributária dentro da legalidade e a defender seus direitos perante o Fisco.</p>
+                        <p>Nossa equipe de especialistas em Direito Tributário atua tanto no contencioso quanto no consultivo, buscando sempre as melhores estratégias para nossos clientes.</p>
+                        
+                        <div class="area-services">
+                            <h4>Serviços:</h4>
+                            <ul>
+                                <li>Planejamento tributário</li>
+                                <li>Defesa em processos administrativos fiscais</li>
+                                <li>Recuperação de créditos tributários</li>
+                                <li>Ações de repetição de indébito</li>
+                                <li>Consultoria em tributos federais, estaduais e municipais</li>
+                                <li>Parcelamentos especiais</li>
+                                <li>Due diligence tributária</li>
+                                <li>Representação perante órgãos fiscalizadores</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="area-detail-image">
+                        <img src="https://via.placeholder.com/500x300" alt="Direito Tributário">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="container">
+            <h2>Precisa de assessoria jurídica especializada?</h2>
+            <p>Entre em contato conosco para uma consulta inicial e descubra como podemos ajudar você ou sua empresa.</p>
+            <a href="contato.html" class="btn">Agende uma Consulta</a>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Silva & Associados</h3>
+                    <p>Advocacia e Consultoria Jurídica</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="sobre.html">Sobre Nós</a></li>
+                        <li><a href="areas.html">Áreas de Atuação</a></li>
+                        <li><a href="equipe.html">Nossa Equipe</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-areas">
+                    <h4>Áreas de Atuação</h4>
+                    <ul>
+                        <li><a href="areas.html#empresarial">Direito Empresarial</a></li>
+                        <li><a href="areas.html#civil">Direito Civil</a></li>
+                        <li><a href="areas.html#trabalhista">Direito Trabalhista</a></li>
+                        <li><a href="areas.html#familia">Direito de Família</a></li>
+                        <li><a href="areas.html#tributario">Direito Tributário</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Redes Sociais</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Silva & Associados Advocacia. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
